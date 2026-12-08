@@ -3,6 +3,9 @@
 Site estático (GitHub Pages), sem backend. Três sorteios independentes, sem repetir pares,
 com o resultado cifrado para cada participante.
 
+**Site:** https://juliavillel.github.io/amigo-secreto/
+**Repositório:** juliavillel/amigo-secreto
+
 ## Comandos
 
 ```bash
@@ -24,7 +27,8 @@ Para mudar o valor exibido, edite `BUDGET_TEXT` em `src/domain/themes.js`.
 
 ## Publicar no GitHub Pages
 
-Settings → Pages → *Deploy from a branch* → `main` / `(root)`.
+No repositório juliavillel/amigo-secreto: Settings → Pages → *Deploy from a branch* → `main` / `(root)`.
+Depois de ativar, o site fica em https://juliavillel.github.io/amigo-secreto/
 
 ## Limites honestos de segurança
 
