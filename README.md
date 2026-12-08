@@ -1,6 +1,6 @@
 # 🎁 Amigo Secreto
 
-**Site:** https://arbgjr.github.io/amigo-secreto/
+**Site:** https://juliavillel.github.io/amigo-secreto/
 
 São **3 sorteios** (tema livre, livros e inicial do nome). Cada pessoa tira **3 pessoas diferentes**, uma por tema, e ninguém tira a si mesmo.
 Ninguém vê quem tirou quem, **nem a organizadora**.
@@ -15,7 +15,7 @@ Valor de cada presente: cerca de R$ 40 a R$ 60 por tema.
 
 ### Passo 1 — Criar o seu código
 
-1. Abra o site: https://arbgjr.github.io/amigo-secreto/
+1. Abra o site: https://juliavillel.github.io/amigo-secreto/
 2. Fica aberta a aba **“1. Cadastrar”**.
 3. Em **“Seu nome”**, escreva seu nome (ex.: `Ana`). Escreva do jeito que o grupo conhece você.
 4. Em **“Sua senha”**, invente uma senha **só sua**, com pelo menos 8 caracteres.
@@ -35,7 +35,7 @@ Agora é só esperar a Juju avisar que o sorteio saiu.
 
 Quando a Juju avisar que o sorteio foi publicado:
 
-1. Abra o site de novo: https://arbgjr.github.io/amigo-secreto/
+1. Abra o site de novo: https://juliavillel.github.io/amigo-secreto/
 2. Toque na aba **“3. Ver resultado”**.
 3. Em **“Quem é você?”**, escolha o seu nome.
 4. Digite a senha que você criou no Passo 1.
@@ -56,8 +56,7 @@ Quando a Juju avisar que o sorteio foi publicado:
 Você faz **3 coisas**: juntar os códigos, sortear e publicar. Você **não vê** quem tirou quem.
 
 ### O que você precisa ter antes
-- Uma conta gratuita no **GitHub** (https://github.com, botão “Sign up”).
-- Ser **convidada como colaboradora** do repositório `arbgjr/amigo-secreto`. Peça para o dono do repositório fazer isso e **aceite o convite** que chegar no seu e-mail.
+- Uma conta no **GitHub** — a sua, `juliavillel`. Você já é dona do repositório `juliavillel/amigo-secreto`, então não precisa de convite de ninguém.
 
 ### Passo A — Juntar os códigos
 1. Mande o link do site no grupo do WhatsApp e peça para todo mundo fazer o **Passo 1** acima.
@@ -76,7 +75,7 @@ Você faz **3 coisas**: juntar os códigos, sortear e publicar. Você **não vê
 ### Passo C — Publicar o sorteio
 Aqui é onde você coloca o texto copiado no GitHub, para o grupo poder ver o resultado.
 
-1. No navegador (Chrome, Safari…), entre em: https://github.com/arbgjr/amigo-secreto e **faça login**.
+1. No navegador (Chrome, Safari…), entre em: https://github.com/juliavillel/amigo-secreto e **faça login**.
    - No celular, se a tela vier muito pequena, use a opção **“Versão para computador”** do navegador.
 2. Toque na pasta **`data`**.
 3. Toque no arquivo **`resultado.json`**.
